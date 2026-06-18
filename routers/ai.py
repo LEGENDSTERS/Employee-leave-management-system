@@ -9,6 +9,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 OPENROUTER_API_KEY=os.getenv("OPENROUTER_API_KEY")
+print("API KEY =", OPENROUTER_API_KEY)
 
 router = APIRouter(
     prefix="/ai",
@@ -156,8 +157,12 @@ Rules:
 
         result = response.json()
 
+        print("\n====== OPENROUTER RESPONSE ======")
+        print(result)
+        print("==============================")
+
         return {
-            "insights": result["choices"][0]["message"]["content"]
+            "raw": result
         }
 
     finally:

@@ -1,18 +1,10 @@
-# Python
 .venv/
 __pycache__/
 *.pyc
-
-# Node
 node_modules/
+hrfronted-v2/hr-frontend/node_modules/
 dist/
-
-# Environment variables
 .env
 .env.local
-
-# VS Code
 .vscode/
-
-# Database files
 *.db
