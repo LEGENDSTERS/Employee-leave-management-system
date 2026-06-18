@@ -1,6 +1,6 @@
 # LeaveHub — React Frontend
 
-A Batman-themed glassmorphism HR platform built with React + Vite, connecting to your FastAPI + MySQL backend.
+A glassmorphism HR platform built with React + Vite, connecting to your FastAPI + MySQL backend.
 
 ## Quick Start
 
