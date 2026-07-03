@@ -240,6 +240,35 @@ Developed by Jeevan as a learning project to gain practical experience with:
 
 ---
 
+
+USER INTERFACE:
+Employee UI
+<img width="959" height="413" alt="Screenshot 2026-07-03 134845" src="https://github.com/user-attachments/assets/9e674185-0a37-49e3-a1cb-8bb1d17a8053" />
+
+Notification feature
+<img width="959" height="392" alt="Screenshot 2026-07-03 134852" src="https://github.com/user-attachments/assets/cb249fa8-2b0a-466d-9cde-a492083d1712" />
+
+AI model types leave request if user describes the leave
+<img width="959" height="414" alt="Screenshot 2026-07-03 135000" src="https://github.com/user-attachments/assets/c7bb505c-e85f-49e2-a852-1c031a41a3c4" />
+
+
+Admin UI
+Dashboard
+<img width="959" height="409" alt="Screenshot 2026-07-03 135411" src="https://github.com/user-attachments/assets/8ed68de1-b473-44b9-9c03-645e28dbae3f" />
+
+Admin can create and delete employees
+<img width="959" height="411" alt="Screenshot 2026-07-03 135420" src="https://github.com/user-attachments/assets/51fbb90c-848f-4cac-aef0-1e6ae2c0f2e3" />
+
+Leave requests can approve or reject . The bot sign is an AI feature which suggests whether or not to approve leave based on reason and leave balance of respective employee
+<img width="959" height="405" alt="Screenshot 2026-07-03 135435" src="https://github.com/user-attachments/assets/fe5e7b6f-7b17-4d6a-a367-53117a66af47" />
+
+
+<img width="959" height="412" alt="Screenshot 2026-07-03 135441" src="https://github.com/user-attachments/assets/93f75164-f44d-4e23-9b1f-e4034282c723" />
+
+
+
+
+
 ## License
 
 This project is developed for educational and portfolio purposes.
